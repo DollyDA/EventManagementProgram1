@@ -4,7 +4,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>User Registration</title>
+    <title>User Registrationnnnnnnnnnnnn</title>
     <style>
         body {
             margin: 0;
